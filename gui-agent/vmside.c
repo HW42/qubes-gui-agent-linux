@@ -2681,7 +2681,7 @@ static void handle_window_flags(Ghandles *g, XID winid)
     int ret, j, changed;
     unsigned i;
     Atom *state_list;
-    Atom new_state_list[12];
+    Atom new_state_list[10 + 3];
     Atom act_type;
     int act_fmt;
     uint32_t tmp_flag;
